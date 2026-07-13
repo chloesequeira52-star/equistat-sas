@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_synthetic_base_descriptives",
+  "source_file": "equistat.sas",
+  "source_lines": "6-52",
+  "source_blob_sha": "e8e308f22d794c45762af3a1212963c1eb3d10bb",
+  "source_commit": "0ab9a7a2034b71459882bf353b91d60c627fc66b",
+  "notes": "STEP 1 verbatim: seeded synthetic population (call streaminit/rand), PROC PRINT first 10 obs, PROC FREQ on sex/race_eth/insurance/education, PROC MEANS on age. Self-contained, no external data."
+}

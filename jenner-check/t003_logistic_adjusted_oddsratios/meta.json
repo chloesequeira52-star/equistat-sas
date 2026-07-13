@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_logistic_adjusted_oddsratios",
+  "source_file": "equistat.sas",
+  "source_lines": "147-183",
+  "source_blob_sha": "e8e308f22d794c45762af3a1212963c1eb3d10bb",
+  "source_commit": "0ab9a7a2034b71459882bf353b91d60c627fc66b",
+  "notes": "Adjusted PROC LOGISTIC with CLASS ref-coding + ODDSRATIO statements + ODS OUTPUT OddsRatios=or_table; PROC PRINT of the captured table. Same string-truncation fix as t002 in the outcome step."
+}

@@ -1,0 +1,54 @@
+                                    First 10 Observations of Synthetic Base Dataset                                     
+
+  Obs  id  age     sex  race_eth  insurance     education
+    1   1   32  Male    White     Insured    HS or less
+    2   2   72  Male    White     Insured    Some college
+    3   3   48  Female  White     Insured    HS or less
+    4   4   68  Female  Black     Insured    College+
+    5   5   33  Male    Hispanic  Insured    College+
+    6   6   25  Male    Hispanic  Insured    Some college
+    7   7   55  Female  White     Insured    Some college
+    8   8   74  Female  White     Insured    HS or less
+    9   9   64  Male    Other     Insured    HS or less
+   10  10   77  Male    Black     Uninsured  Some college
+
+... 90 more observations (showing 10 of 100)
+
+                                   Frequency Distributions for Synthetic Base Dataset                                   
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+sex       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Female           47     47.00           47        47.00
+Male             53     53.00          100       100.00
+
+                                      Cumulative    Cumulative
+race_eth    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+Black              22     22.00           22        22.00
+Hispanic           21     21.00           43        43.00
+Other              18     18.00           61        61.00
+White              39     39.00          100       100.00
+
+                                       Cumulative    Cumulative
+insurance    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Insured             79     79.00           79        79.00
+Uninsured           21     21.00          100       100.00
+
+                                          Cumulative    Cumulative
+education       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+College+               35     35.00           35        35.00
+HS or less             30     30.00           65        65.00
+Some college           35     35.00          100       100.00
+                                               Summary Statistics for Age                                               
+
+                                                  The MEANS Procedure
+
+ Variable         N           Mean        Minimum        Maximum
+ ---------------------------------------------------------------
+ age            100     51.3700000     18.0000000     80.0000000
+ ---------------------------------------------------------------
