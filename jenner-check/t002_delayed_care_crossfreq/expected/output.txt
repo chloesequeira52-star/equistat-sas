@@ -1,0 +1,36 @@
+                                           Overall Prevalence of Delayed Care                                           
+
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+delayed_care    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                      78     78.00           78        78.00
+1                      22     22.00          100       100.00
+                                            Delayed Care by Insurance Status                                            
+
+                                                   The FREQ Procedure
+
+Table of delayed_care by insurance
+
+delayed_care |   Insured | Uninsured |      Total
+-------------+-----------+-----------+-----------
+0            |        64 |        14 |         78
+-------------+-----------+-----------+-----------
+1            |        15 |         7 |         22
+-------------+-----------+-----------+-----------
+Total        |        79 |        21 |        100
+
+                                             Delayed Care by Race/Ethnicity                                             
+
+                                                   The FREQ Procedure
+
+Table of delayed_care by race_eth
+
+delayed_care |     Black |  Hispanic |     Other |     White |      Total
+-------------+-----------+-----------+-----------+-----------+-----------
+0            |        16 |        16 |        17 |        29 |         78
+-------------+-----------+-----------+-----------+-----------+-----------
+1            |         6 |         5 |         1 |        10 |         22
+-------------+-----------+-----------+-----------+-----------+-----------
+Total        |        22 |        21 |        18 |        39 |        100

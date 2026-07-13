@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_delayed_care_crossfreq",
+  "source_file": "equistat.sas",
+  "source_lines": "6-104",
+  "source_blob_sha": "e8e308f22d794c45762af3a1212963c1eb3d10bb",
+  "source_commit": "0ab9a7a2034b71459882bf353b91d60c627fc66b",
+  "notes": "Synthetic population + delayed_care outcome model, then PROC FREQ crosstabs (delayed_care*insurance and *race_eth with nocol nopercent). Fixed two author string truncations (Some colle->Some college, Hispa->Hispanic) so effect conditions fire; PROC/options unchanged."
+}

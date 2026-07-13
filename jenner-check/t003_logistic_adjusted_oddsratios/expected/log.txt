@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA synthetic_base
+
+
+NOTE: Wrote synthetic_base (100 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA synthetic_full
+
+
+NOTE: Read 100 rows from synthetic_base.
+NOTE: Wrote synthetic_full (100 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: ODDSRATIOS -> or_table
+NOTE: PROC LOGISTIC data=synthetic_full
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: ODS OUTPUT: All output destinations closed.
+NOTE: PROC PRINT data=or_table
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables

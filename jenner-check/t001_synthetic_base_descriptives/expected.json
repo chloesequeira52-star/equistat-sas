@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-13T08:26:40.240687+00:00",
+  "_captured_run_id": "r_b919f13388ee44c9865db2814f2b0a57",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote synthetic_base (100 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 6 variables",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

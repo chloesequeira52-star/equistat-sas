@@ -1,0 +1,75 @@
+                                           Adjusted Logistic Regression Model                                           
+
+                                     
+---------------------------  --------
+Number of Observations Read       100
+Number of Observations Used       100
+
+              Response Profile              
+  Probability modeled is delayed_care='1'   
+
+Ordered Value  delayed_care  Total Frequency
+-------------  ------------  ---------------
+            1  0                          78
+            2  1                          22
+
+               Class Level Information               
+
+Class        Levels  Values                          
+---------  --------  --------------------------------
+insurance         2  Insured Uninsured               
+sex               2  Female Male                     
+race_eth          4  Black Hispanic Other White      
+education         3  College+ HS or less Some college
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: delayed_care
+
+Criterion     Value
+---------  --------
+AIC         100.134
+-2 Log L     82.134
+SC          123.580
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   -1.6549          1.1973           1.9105      0.1669
+insurance    0.8322          0.6713           1.5368      0.2151
+age         -0.0314          0.0166           3.5527      0.0594
+sex          0.3853          0.6229           0.3826      0.5362
+race_eth     0.4024          0.7360           0.2988      0.5846
+race_eth    -0.0867          0.7040           0.0152      0.9019
+race_eth    -2.1372          1.1953           3.1968      0.0738
+education    2.8601          0.9012          10.0729      0.0015
+education    1.4854          0.8613           2.9740      0.0846
+
+                     Odds Ratio Estimates                      
+
+Effect     Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+---------  --------------  -----------------  -----------------
+insurance           2.298              0.617              8.566
+age                 0.969              0.938              1.001
+sex                 1.470              0.434              4.984
+race_eth            1.495              0.353              6.328
+race_eth            0.917              0.231              3.644
+race_eth            0.118              0.011              1.228
+education          17.464              2.986            102.145
+education           4.417              0.816             23.892
+
+                                         Extracted Odds Ratio Table (or_table)                                          
+
+  Obs     EFFECT   ODDSRATIOEST       LOWERCL        UPPERCL
+    1  insurance   2.2983116318  0.6166202886    8.566432948
+    2  age         0.9691080779  0.9379971387   1.0012508865
+    3  sex         1.4700514851   0.433616848    4.983780909
+    4  race_eth    1.4953459963  0.3533625138   6.3279481032
+    5  race_eth    0.9169114073  0.2307160287   3.6439883857
+    6  race_eth    0.1179810537  0.0113325785   1.2282755424
+    7  education  17.4636909915  2.9857631405  102.144908585
+    8  education   4.4166248596  0.8164559014  23.8917682112

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T08:26:40.240687+00:00",
+  "_captured_run_id": "r_a352f121c5d2495c864c03da28a20750",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote synthetic_full (100 rows, 8 columns).",
+    "NOTE: PROC LOGISTIC data=synthetic_full",
+    "NOTE: PROC PRINT completed: 8 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
